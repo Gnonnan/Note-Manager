@@ -5,6 +5,7 @@ composer.phar
 credentials.md
 utilisateurs.txt
 dump.sql
+docker-compose.yml
 
 # Fichiers de test locaux
 note_manager_v5.html

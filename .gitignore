@@ -1,0 +1,10 @@
+# Fichiers binaires ou exécutables locaux
+composer.phar
+
+# Fichiers sensibles (Mots de passe, identifiants, base de données)
+credentials.md
+utilisateurs.txt
+dump.sql
+
+# Fichiers de test locaux
+note_manager_v5.html
